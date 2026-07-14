@@ -1,0 +1,73 @@
+.results-card-container {
+    background-color: var(--very-dark-cyan);
+    border-radius: 15px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .results-display-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  .result-data-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .result-main-title {
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 700;
+  }
+  
+  .result-sub-label {
+    color: var(--grayish-cyan);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  
+  .result-display-number {
+    color: var(--strong-cyan);
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1px;
+  }
+  
+  .results-reset-btn {
+    width: 100%;
+    background-color: var(--disabled-reset-bg);
+    color: rgba(0, 71, 75, 0.35); 
+    border: none;
+    border-radius: 5px;
+    padding: 14px;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: not-allowed;
+    transition: all 0.15s ease;
+    margin-top: 32px;
+  }
+  
+  .results-reset-btn.is-active-reset {
+    background-color: var(--strong-cyan);
+    color: var(--very-dark-cyan);
+    cursor: pointer;
+  }
+  
+  .results-reset-btn.is-active-reset:hover {
+    background-color: #9fe8df;
+  }
+  
+  @media (max-width: 768px) {
+    .results-card-container {
+      padding: 24px;
+    }
+    .result-display-number {
+      font-size: 32px;
+    }
+  }
